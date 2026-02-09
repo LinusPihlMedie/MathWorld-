@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mysteriet i det Matematiska Slottet</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Mysteriet i det Matematiska Slottet</h1>
+        <div class="keys-collected">
+          <span id="key-count">Nycklar: 0/5</span>
+        </div>
+      </header>
+
+      <main>
+        <div class="game-area">
+          <div class="room-info">
+            <h2 id="room-name">Välkommen</h2>
+            <p id="room-description">Laddar...</p>
+            <div id="room-image" class="room-image"></div>
+          </div>
+
+          <div class="inventory">
+            <h3>Ditt Inventory</h3>
+            <div id="inventory-items">Tomt</div>
+          </div>
+
+          <div id="puzzle-area" class="puzzle-area hidden">
+            <h3>Lös Mattepusslet</h3>
+            <p id="puzzle-question"></p>
+            <input
+              type="number"
+              id="answer-input"
+              placeholder="Skriv ditt svar"
+            />
+            <button onclick="checkAnswer()" class="btn btn-primary">
+              Kontrollera Svar
+            </button>
+            <p id="puzzle-feedback" class="feedback"></p>
+          </div>
+
+          <div class="navigation">
+            <h3>Vägar</h3>
+            <div id="exits"></div>
+          </div>
+
+          <div id="message-area" class="message-area"></div>
+        </div>
+      </main>
+
+      <footer>
+        <button onclick="saveGame()" class="btn btn-save">Spara Spel</button>
+        <button onclick="resetGame()" class="btn btn-reset">Starta Om</button>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

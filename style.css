@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.keys-collected {
+    font-size: 1.2em;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+main {
+    padding: 30px;
+}
+
+.game-area {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.room-info {
+    background: #f7fafc;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #667eea;
+}
+
+.room-info h2 {
+    color: #2d3748;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+.room-info p {
+    color: #4a5568;
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+.room-image {
+    margin-top: 15px;
+    font-size: 4em;
+    text-align: center;
+}
+
+.inventory {
+    background: #fff5f5;
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 5px solid #f56565;
+}
+
+.inventory h3 {
+    color: #c53030;
+    margin-bottom: 10px;
+}
+
+#inventory-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.item {
+    background: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 2px solid #fc8181;
+    font-size: 1.1em;
+}
+
+.puzzle-area {
+    background: #fffaf0;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #ed8936;
+}
+
+.puzzle-area.hidden {
+    display: none;
+}
+
+.puzzle-area h3 {
+    color: #c05621;
+    margin-bottom: 15px;
+}
+
+#puzzle-question {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #2d3748;
+    margin: 15px 0;
+}
+
+#answer-input {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1em;
+    border: 2px solid #ed8936;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.navigation {
+    background: #f0fff4;
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 5px solid #48bb78;
+}
+
+.navigation h3 {
+    color: #2f855a;
+    margin-bottom: 15px;
+}
+
+#exits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn {
+    padding: 12px 24px;
+    font-size: 1em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary {
+    background: #667eea;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #5568d3;
+}
+
+.btn-nav {
+    background: #48bb78;
+    color: white;
+}
+
+.btn-nav:hover {
+    background: #38a169;
+}
+
+.btn-save {
+    background: #4299e1;
+    color: white;
+}
+
+.btn-save:hover {
+    background: #3182ce;
+}
+
+.btn-reset {
+    background: #fc8181;
+    color: white;
+}
+
+.btn-reset:hover {
+    background: #f56565;
+}
+
+.message-area {
+    background: #e6fffa;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #38b2ac;
+    font-size: 1.1em;
+    color: #234e52;
+}
+
+.message-area.hidden {
+    display: none;
+}
+
+.feedback {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.feedback.correct {
+    background: #c6f6d5;
+    color: #22543d;
+}
+
+.feedback.incorrect {
+    background: #fed7d7;
+    color: #742a2a;
+}
+
+footer {
+    background: #edf2f7;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 1.5em;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    #exits {
+        flex-direction: column;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+}
